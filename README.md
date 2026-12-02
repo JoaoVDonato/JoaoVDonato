@@ -19,7 +19,7 @@ Here are some ideas to get you started:
 -->
 ```Java
 Dev joaoDonato = Dev.builder()
-      .academicEducation(null)
+      .academicEducation("Eng. de Software (cursando)")
       .workExperience(List.of("Java Developer in NRisk: Julho 2023 - Now"))
       .code(List.of("Java"))
       .tools(List.of("Spring Boot", "Swagger", "Docker", "RabbitMQ", "Maven", "JUnit"))
